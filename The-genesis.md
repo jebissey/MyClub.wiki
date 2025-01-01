@@ -1,6 +1,6 @@
 I discovered the joys of computing with the microcomputers of the 80s that you plugged into a TV (Sinclair ZX81 and Spectrum).
 
-Years later I decided to dig out the programmes I'd created and share them with others [here](http://jebissey.free.fr)
+Years later I decided to dig out the programs I'd created and share them with others [here](http://jebissey.free.fr)
 
 
 
@@ -12,7 +12,7 @@ As time goes by and the associations change, many of these sites are no longer u
 
 For the latter I chose PluXml for its ease of use.
 
-None of these programmes currently work with **php 5.6** hosting, except PluXml with some acrobatics.
+None of these CMS currently work with **php 5.6** hosting, except PluXml with some acrobatics.
 
 
 

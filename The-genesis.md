@@ -12,7 +12,7 @@ As time goes by and the associations change, many of these sites are no longer u
 
 For the latter I chose PluXml for its ease of use.
 
-For hosting with php 5.6, none of these programmes work. Except PluXml with some acrobatics.
+For hosting with **php 5.6**, none of these programmes work. Except PluXml with some acrobatics.
 
 
 

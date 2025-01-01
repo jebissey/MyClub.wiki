@@ -1,8 +1,6 @@
 I discovered the joys of computing with the microcomputers of the 80s that you plugged into a TV (Sinclair ZX81 and Spectrum).
 
-Years later I decided to dig out the programmes I'd created and share them with others
-
-[here](http://jebissey.free.fr)
+Years later I decided to dig out the programmes I'd created and share them with others [here](http://jebissey.free.fr)
 
 
 

@@ -16,4 +16,4 @@ For hosting with php 5.6, none of these programmes work. Except PluXml with some
 
 
 
-This web application can be installed by simply copying and pasting its files and folders. All site data is stored in a Sqlight database.
+The main objectives were a simple copy and paste installation of its files and folders, and all the site data stored in a SQLight database.

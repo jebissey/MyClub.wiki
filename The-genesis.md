@@ -12,7 +12,6 @@ As time goes by and the associations change, many of these sites are no longer u
 
 For the latter I chose PluXml for its ease of use.
 
-None of these CMS currently work with **php 5.6** hosting, except PluXml with some acrobatics.
 
 
 
